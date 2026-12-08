@@ -4,7 +4,13 @@
 
 The same average discovery curve can come from searches that behave very differently. A shared gateway can move an entire wave; separate gateways can change the shape of the curve within one run. Neither effect requires a change in the set of feasible designs.
 
-![Both trees share the same pooled curve, but their figures differ after recentering each realized run.](visuals/same-pool-different-runs.svg)
+## Watch the animation
+
+![A branching canopy fills, pauses at a narrow passage, then blooms again as the discovery curve rises. The camera dives into a branch and the sequence repeats.](media/the-second-bloom-loop.gif)
+
+[Full-resolution MP4 with sound](https://raw.githubusercontent.com/OdysseusClaw/the-second-bloom/main/media/the-second-bloom.mp4) · 29 seconds
+
+The film illustrates the search mechanism: lights mark newly reached designs and the curve tracks cumulative discovery. The nested repetition is deliberately drawn, not evidence of an emergent fractal law.
 
 ## Start here
 
@@ -14,6 +20,8 @@ The same average discovery curve can come from searches that behave very differe
 - [The Lean development](formal/README.md) lists exactly which statements are checked and which remain paper proofs.
 
 ## The result
+
+![Both trees share the same pooled curve, but their curves differ after recentering each realized run.](visuals/same-pool-different-runs.svg)
 
 Fix the designs before running the search. Sample two of them independently **from the same realization**. If the pooled one-target distribution converges, the individual coverage profiles converge to that same deterministic law exactly when the pooled same-run pair converges to two independent draws from that law. This statement does not assume a tree, a Gaussian, or finite variance.
 
