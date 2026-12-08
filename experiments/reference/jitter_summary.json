@@ -1,0 +1,107 @@
+{
+  "depth": 14,
+  "seed": 20261208,
+  "ratio": 0.375,
+  "relative_jitter": 0.1,
+  "terminal_band": 0.009999999999854481,
+  "levels": [
+    {
+      "level": 1,
+      "sibling_pairs": 1,
+      "min_observed_gap": 0.2727598531939293,
+      "finite_worst_case_gap": 0.08000208804078283,
+      "survives_terminal_band": true
+    },
+    {
+      "level": 2,
+      "sibling_pairs": 2,
+      "min_observed_gap": 0.14189162074435444,
+      "finite_worst_case_gap": 0.03000208804078284,
+      "survives_terminal_band": true
+    },
+    {
+      "level": 3,
+      "sibling_pairs": 4,
+      "min_observed_gap": 0.04508126336895657,
+      "finite_worst_case_gap": 0.011252088040782838,
+      "survives_terminal_band": true
+    },
+    {
+      "level": 4,
+      "sibling_pairs": 8,
+      "min_observed_gap": 0.014267288867813477,
+      "finite_worst_case_gap": 0.004220838040782837,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 5,
+      "sibling_pairs": 16,
+      "min_observed_gap": 0.004705045223272464,
+      "finite_worst_case_gap": 0.0015841192907828372,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 6,
+      "sibling_pairs": 32,
+      "min_observed_gap": 0.0017397366153090843,
+      "finite_worst_case_gap": 0.0005953497595328372,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 7,
+      "sibling_pairs": 64,
+      "min_observed_gap": 0.00046535993005818453,
+      "finite_worst_case_gap": 0.0002245611853140872,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 8,
+      "sibling_pairs": 128,
+      "min_observed_gap": 0.0002118798645824427,
+      "finite_worst_case_gap": 8.551546998205594e-05,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 9,
+      "sibling_pairs": 256,
+      "min_observed_gap": 8.3659540177905e-05,
+      "finite_worst_case_gap": 3.3373326732544226e-05,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 10,
+      "sibling_pairs": 512,
+      "min_observed_gap": 2.4728968310228083e-05,
+      "finite_worst_case_gap": 1.3820023013977334e-05,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 11,
+      "sibling_pairs": 1024,
+      "min_observed_gap": 1.0492670844541862e-05,
+      "finite_worst_case_gap": 6.487534119514749e-06,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 12,
+      "sibling_pairs": 2048,
+      "min_observed_gap": 4.720279866887722e-06,
+      "finite_worst_case_gap": 3.737850784091279e-06,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 13,
+      "sibling_pairs": 4096,
+      "min_observed_gap": 3.0146387871354817e-06,
+      "finite_worst_case_gap": 2.706719533307478e-06,
+      "survives_terminal_band": false
+    },
+    {
+      "level": 14,
+      "sibling_pairs": 8192,
+      "min_observed_gap": 2.330758434254676e-06,
+      "finite_worst_case_gap": 2.3200453142635523e-06,
+      "survives_terminal_band": false
+    }
+  ]
+}

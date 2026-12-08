@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/.venv/
+/formal/.lake/
+/formal/.runtime/
+/experiments/coverage_profiles.csv
+/experiments/jitter_profile.csv
+/experiments/exact_summary.json
+/experiments/jitter_summary.json
+/experiments/shared_delays_summary.json

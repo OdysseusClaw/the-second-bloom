@@ -1,0 +1,55 @@
+{
+  "clock": "independent 1 or 2 rounds per edge with equal probability",
+  "seed": 20261208,
+  "realized_trees_per_topology": 4096,
+  "exact": {
+    "16": {
+      "common_trunk": {
+        "mean_overlap": 0.3124847412109375,
+        "overlap_variance": 0.0077886579092592,
+        "pair_excess": -0.041473819041914516
+      },
+      "two_trunks": {
+        "mean_overlap": 0.2811279296875,
+        "overlap_variance": 0.0828094333410263,
+        "pair_excess": 0.39378450389775804
+      }
+    },
+    "64": {
+      "common_trunk": {
+        "mean_overlap": 0.26562499999999994,
+        "overlap_variance": 0.00048828124999991587,
+        "pair_excess": -0.018560434585785893
+      },
+      "two_trunks": {
+        "mean_overlap": 0.257812499998181,
+        "overlap_variance": 0.06671142577846467,
+        "pair_excess": 0.34227146812714554
+      }
+    },
+    "256": {
+      "common_trunk": {
+        "mean_overlap": 0.25390625,
+        "overlap_variance": 3.0517578124999997e-05,
+        "pair_excess": -0.005071132918505524
+      },
+      "two_trunks": {
+        "mean_overlap": 0.251953125,
+        "overlap_variance": 0.06349563598632812,
+        "pair_excess": 0.3351921411966814
+      }
+    }
+  },
+  "realized_depth_16": {
+    "common_trunk": {
+      "launch_centroid_variance": 0.30606948940801626,
+      "pooled_cdf_error_vs_exact_binomial": 0.004869222640991211,
+      "pair_excess": -0.044081772969850164
+    },
+    "two_trunks": {
+      "launch_centroid_variance": 0.2785058151348494,
+      "pooled_cdf_error_vs_exact_binomial": 0.0008831024169921875,
+      "pair_excess": 0.38699247717062457
+    }
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive experiment on shared delays and discovery curves in a technology maze.">
+<title>The Second Bloom · Shared-delay explorer</title>
+<link rel="stylesheet" href="explorer.css"><script defer src="explorer.js"></script>
+</head>
+<body><main>
+  <header><p class="eyebrow">THE SECOND BLOOM <span> / </span> INTERACTIVE EXPERIMENT</p>
+  <h1>One average.<br><em>Different searches.</em></h1>
+  <p class="lede">Two mazes can have exactly the same average discovery curve. Run either maze once and the shape can tell a different story.</p></header>
+  <section class="experiment" aria-labelledby="experiment">
+    <div class="toolhead"><h2 id="experiment">Draw a realization</h2><span>16 edges per target path · 1 or 2 rounds per edge</span></div>
+    <div class="controls">
+      <fieldset><legend>Layout</legend>
+        <label><input type="radio" name="trunks" value="1"> One shared trunk</label>
+        <label><input type="radio" name="trunks" value="2" checked> Two separate trunks</label>
+      </fieldset>
+      <fieldset><legend>View</legend>
+        <label><input type="checkbox" id="center"> Recenter this run</label>
+        <label><input type="checkbox" id="rate"> Show discovery rate</label>
+      </fieldset>
+      <div class="seed"><label for="seed">Seed</label><div><input id="seed" type="number" value="128" min="0" max="4294967295" step="1"><button type="button" id="new-seed">Next run <span aria-hidden="true">↗</span></button></div></div>
+    </div>
+    <div class="legend"><span class="mark observed">One realized search</span><span class="mark pooled">Exact pooled distribution</span></div>
+    <div class="chart-wrap"><svg viewBox="0 0 690 335" role="img" aria-labelledby="chart-title chart-desc">
+      <title id="chart-title">Observed and pooled discovery profiles</title><desc id="chart-desc">A coral line shows one realized search, and a dashed teal line shows the identical pooled law for both layouts.</desc>
+      <text x="56" y="17" id="rate-axis">Coverage</text>
+      <g class="grid"><path d="M56 27H660 M56 90.25H660 M56 153.5H660 M56 216.75H660 M56 280H660"/><path class="zero" d="M358 27V280"/></g>
+      <g class="axis" text-anchor="end"><text class="y-tick" x="48" y="32">100%</text><text class="y-tick" x="48" y="95">75%</text><text class="y-tick" x="48" y="158">50%</text><text class="y-tick" x="48" y="221">25%</text><text class="y-tick" x="48" y="285">0%</text></g>
+      <g class="axis" text-anchor="middle"><text x="103.68" y="302">−8</text><text x="230.84" y="302">−4</text><text x="358" y="302">0</text><text x="485.16" y="302">4</text><text x="612.32" y="302">8</text><text x="358" y="327">Rounds relative to clock origin</text></g>
+      <clipPath id="graph-area"><rect x="55" y="17" width="606" height="266"/></clipPath>
+      <g clip-path="url(#graph-area)"><path id="pooled" class="series"/><path id="observed" class="series"/></g>
+    </svg></div>
+    <p id="clock-note" class="clock-note"></p>
+    <dl class="readout" aria-live="polite"><div><dt>Trunk passage</dt><dd id="trunk-readout">—</dd></div><div><dt>Fixed target cohort</dt><dd id="leaves">—</dd></div><div><dt>Run mean</dt><dd id="centroid">—</dd></div></dl>
+    <noscript><p>JavaScript is required for new model runs. The underlying experiment is also reproducible from the repository's command line scripts.</p></noscript>
+  </section>
+  <section class="guide" aria-labelledby="guide"><h2 id="guide">What to look for</h2>
+  <div class="guidegrid"><article><span>01 / A COMMON CLOCK</span><h3>One delay, everybody waits.</h3><p>In the first layout all targets inherit the same trunk delay. Shifting the origin removes the shared trunk’s translation; the downstream clocks still vary.</p></article>
+  <article><span>02 / DIFFERENT CLOCKS</span><h3>Two delays, no single correction.</h3><p>In the second layout, each half inherits a different trunk delay. Recentering moves both halves together, so it cannot erase their separation. It does not take two visible peaks to be a mixture.</p></article>
+  <article><span>03 / THE CONTROL</span><h3>Average over runs and the difference disappears.</h3><p>Every path sums 16 independent delays. Both layouts therefore have exactly the same pooled law: 16 plus a Binomial(16, ½). The two stem lengths give the same mean fraction of shared edges only in the large-depth limit.</p></article></div></section>
+  <footer><p>Counts first discoveries in a fixed cohort, not adoption, performance, or expenditures. This is a synthetic experiment, not evidence about an observed technology.</p></footer>
+</main></body></html>
